@@ -97,7 +97,7 @@ a{color:inherit;text-decoration:none}
 .fmt{display:grid;grid-template-columns:180px 1fr;background:var(--card);height:300px;align-items:center}
 .fmt img{width:180px;height:300px;object-fit:cover;display:block}
 .fmt div{padding:0 28px}
-.fmt h3{font-size:34px;line-height:1.1}.fmt p{font-size:25px;line-height:1.35;color:var(--md);margin-top:12px}
+.fmt small{display:block;font-size:22px;font-weight:700;color:var(--orange);margin-bottom:10px;line-height:1.2}.fmt h3{font-size:34px;line-height:1.1}.fmt p{font-size:24px;line-height:1.35;color:var(--md);margin-top:10px}
 
 /* case */
 .case .txt{width:860px}
@@ -123,10 +123,14 @@ a{color:inherit;text-decoration:none}
 .lg span{font-size:44px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;line-height:1;text-align:center}
 #s11 .src{margin-top:26px}
 
-/* 12 tvare */
-.faces{position:absolute;left:120px;right:120px;top:290px;display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
-.face .phone{position:relative;width:100%;height:500px}
-.face h3{font-size:34px;margin-top:24px}.face p{font-size:25px;color:var(--md);margin-top:8px;line-height:1.35}
+/* 12 statiky */
+.sts{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:56px}
+.st{display:block}
+.st img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--card)}
+.st small{display:block;font-size:21px;font-weight:700;color:var(--orange);line-height:1.2;margin-top:20px}
+.st h3{font-size:30px;line-height:1.1;margin-top:8px}
+.st b{display:block;font-size:56px;letter-spacing:-.03em;color:var(--orange);line-height:1;margin-top:12px;white-space:nowrap}
+.st span{display:block;font-size:21px;line-height:1.35;color:var(--md);margin-top:8px}
 
 /* 13 preco */
 .why{display:grid;grid-template-columns:1fr 1fr;gap:34px 80px;margin-top:56px}
@@ -185,7 +189,7 @@ a{color:inherit;text-decoration:none}
       <div class="a" style="--d:.65s"><b>Kde nás nájdete</b><span>Instagram a TikTok @sidenoteczsk, web sidenote.media, vlastný podcast a štúdio v Prahe.</span></div>
     </div>
   </div>
-  <div class="ph" style="--d:.4s;--r:4deg;left:1250px;top:90px;width:300px;height:533px"><img src="img/jansociete.jpg" alt="Juraj na módnej show"></div>
+  <div class="ph" style="--d:.4s;--r:4deg;left:1250px;top:90px;width:300px;height:533px"><img src="img/designblok.jpg" alt="Juraj na Designbloku"></div>
   <div class="ph" style="--d:.55s;--r:-3deg;left:1520px;top:330px;width:290px;height:515px"><img src="img/superstar.jpg" alt="Rozhovor zo Superstar"></div>
   <div class="ph" style="--d:.7s;--r:-6deg;left:1180px;top:620px;width:300px;height:400px"><img src="img/wrong.jpg" alt=""></div>
 </section>
@@ -243,12 +247,12 @@ a{color:inherit;text-decoration:none}
 <section class="slide navy" id="s7">
   <div class="stack"><div class="box">Čo tvoríme</div></div>
   <div class="fmts">
-    <div class="fmt a" style="--d:.25s"><img src="img/adela.jpg" alt=""><div><h3>Rozhovory</h3><p>S hudobníkmi, hercami aj tvorcami. Od Adély Jergovej po finále Superstar.</p></div></div>
-    <div class="fmt a" style="--d:.32s"><img src="img/cabaret.jpg" alt=""><div><h3>Eventy a festivaly</h3><p>Fitchecky, zákulisie a atmosféra priamo z miesta. Doma aj v zahraničí.</p></div></div>
-    <div class="fmt a" style="--d:.39s"><img src="img/medicine-fall.jpg" alt=""><div><h3>Módne videá</h3><p>Outfity, trendy a styling s našimi tvorcami. Prirodzene, nie ako reklama.</p></div></div>
-    <div class="fmt a" style="--d:.46s"><img src="img/adela-tour.jpg" alt=""><div><h3>Aktuality</h3><p>Čo sa deje v popkultúre, každý deň a rýchlejšie ako ostatní.</p></div></div>
-    <div class="fmt a" style="--d:.53s"><img src="img/wrong.jpg" alt=""><div><h3>Vlastné formáty</h3><p>Wrong answers only, Na káve s, Side Hustle a ďalšie, ktoré si diváci pamätajú.</p></div></div>
-    <div class="fmt a" style="--d:.6s"><img src="img/grape.jpg" alt=""><div><h3>Web a podcast</h3><p>Články na sidenote.media a podcast o popkultúre z nášho štúdia v Prahe.</p></div></div>
+    <div class="fmt a" style="--d:.25s"><img src="img/designblok.jpg" alt=""><div><small>Juraj Novosad</small><h3>Pokrytie akcií</h3><p>Festivaly, módne týždne a premiéry. Zákulisie a atmosféra priamo z miesta.</p></div></div>
+    <div class="fmt a" style="--d:.32s"><img src="img/superstar.jpg" alt=""><div><small>Juraj Novosad</small><h3>Rozhovory</h3><p>S hudobníkmi, hercami aj tvorcami. Od Adély Jergovej po finále Superstar.</p></div></div>
+    <div class="fmt a" style="--d:.39s"><img src="img/medicine-fall.jpg" alt=""><div><small>Martin Kostyšák × Medicine</small><h3>Módne videá</h3><p>Trendy, outfity a styling. Prirodzene, nie ako reklama.</p></div></div>
+    <div class="fmt a" style="--d:.46s"><img src="img/kaja-ln.jpg" alt=""><div><small>Karolína Floková × Live Nation</small><h3>Koncerty</h3><p>Čo stojí za to zažiť tento mesiac a kde kúpiť lístky.</p></div></div>
+    <div class="fmt a" style="--d:.53s"><img src="img/zuzka.jpg" alt=""><div><small>Zuzana Kavečanská</small><h3>Móda a umenie</h3><p>Galérie, vlastná tvorba a styling. Hovorené videá pre Slovensko.</p></div></div>
+    <div class="fmt a" style="--d:.6s"><img src="img/adela-tour.jpg" alt=""><div><small>Naša redakcia</small><h3>Aktuality a statiky</h3><p>Popkultúra každý deň, carousely, súťaže a vlastné formáty.</p></div></div>
   </div>
 </section>
 
@@ -311,13 +315,14 @@ a{color:inherit;text-decoration:none}
 </section>
 
 <section class="slide navy" id="s12">
-  <div class="txt" style="width:1400px"><div class="stack"><div class="box">Naše tváre</div></div>
-  <p class="lead a" style="--d:.25s;max-width:none">Tvorcovia, ktorým diváci veria. Vaše produkty ukážu tak, ako by to spravili pre seba.</p></div>
-  <div class="faces">
-    <div class="face a" style="--d:.3s"><div class="phone" style="--d:.3s"><img src="img/jansociete.jpg" alt="Juraj Novosad"></div><h3>Juraj Novosad</h3><p>Head of Video a moderátor, hlavná tvár rozhovorov</p></div>
-    <div class="face a" style="--d:.4s"><div class="phone" style="--d:.4s"><video src="img/martin.mp4" poster="img/martin.jpg" muted loop playsinline preload="metadata"></video></div><h3>Martin Kostyšák</h3><p>Módne videá a vlastné formáty</p></div>
-    <div class="face a" style="--d:.5s"><div class="phone" style="--d:.5s"><video src="img/zuzka.mp4" poster="img/zuzka.jpg" muted loop playsinline preload="metadata"></video></div><h3>Zuzana Kavečanská</h3><p>Móda, umenie a hovorené videá pre Slovensko</p></div>
-    <div class="face a" style="--d:.6s"><div class="phone" style="--d:.6s"><video src="img/kaja.mp4" poster="img/kaja.jpg" muted loop playsinline preload="metadata"></video></div><h3>Karolína Floková</h3><p>Moodové aj hovorené videá pre Česko</p></div>
+  <div class="stack"><div class="box">Statické</div><div class="box" style="--d:.15s">spolupráce</div></div>
+  <div class="sts">
+    <a class="st a" style="--d:.25s" href="https://www.instagram.com/p/DbSX8k9jaZh/" target="_blank" rel="noopener"><img src="img/baddest.jpg" alt=""><div><small>Universal Music</small><h3>Ain't in LA</h3><b>317 tis.</b><span>zhliadnutí v Bratislave a ďalších 40 tis. v Prahe</span></div></a>
+    <a class="st a" style="--d:.32s" href="https://www.instagram.com/p/Dg-brNLjcPW/" target="_blank" rel="noopener"><img src="img/ln-vianoce.jpg" alt=""><div><small>Live Nation</small><h3>Lístky pod stromček</h3><span>Vianočný výber koncertov ako darček pre rodičov</span></div></a>
+    <a class="st a" style="--d:.39s" href="https://www.instagram.com/p/Dew18d4jqk7/" target="_blank" rel="noopener"><img src="img/badw-sutaz.jpg" alt=""><div><small>Bratislava Design Week</small><h3>Súťaž o lístky</h3><span>Program festivalu a súťaž, ktorá rozprúdila komentáre</span></div></a>
+    <a class="st a" style="--d:.46s" href="https://www.instagram.com/p/Dgu9ga9jXs-/" target="_blank" rel="noopener"><img src="img/zdw.jpg" alt=""><div><small>Zlin Design Week</small><h3>Best in Design</h3><span>Open call pre mladých dizajnérov</span></div></a>
+    <a class="st a" style="--d:.53s" href="https://www.instagram.com/p/DdBHwglDvKs/" target="_blank" rel="noopener"><img src="img/bmd.jpg" alt=""><div><small>Bratislavské módne dni</small><h3>Runway season</h3><span>Všetko, čo treba vedieť pred prehliadkami</span></div></a>
+    <a class="st a" style="--d:.6s" href="https://www.instagram.com/p/Ddqg9tYjnpS/" target="_blank" rel="noopener"><img src="img/dafilms.jpg" alt=""><div><small>DAFilms</small><h3>Filmový tip</h3><span>Volklore, film so strieborným študentským Oscarom</span></div></a>
   </div>
 </section>
 
