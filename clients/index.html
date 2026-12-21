@@ -35,8 +35,8 @@ a{color:inherit;text-decoration:none}
 .orange .box{background:var(--cream);color:var(--orange)}
 .lead{font-size:34px;line-height:1.4}
 .btn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:26px;padding:18px 28px;border:0;font-family:inherit;cursor:pointer;line-height:1.1}
-.foot{position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:center;z-index:3;font-size:22px;font-weight:700;opacity:.75}
-.foot img{height:32px;display:block}
+.foot{position:absolute;right:120px;top:52px;display:flex;align-items:center;gap:26px;z-index:3;font-size:22px;font-weight:700}.foot span{opacity:.7}
+.foot img{height:30px;display:block}
 .orange .foot img,.navy .foot img{filter:none}.orange .foot img{filter:brightness(0) invert(1)}
 .phone{position:absolute;background:#0b0c2c;border-radius:50px;padding:12px;box-shadow:0 50px 110px rgba(5,6,30,.4);opacity:0;transform:translateY(150px) rotate(5deg);transition:opacity .9s var(--ease) var(--d,.2s),transform 1.1s var(--ease) var(--d,.2s)}
 .in .phone{opacity:1;transform:rotate(var(--r,0deg))}
@@ -85,9 +85,9 @@ a{color:inherit;text-decoration:none}
 
 /* 6 top obsah */
 .tops{display:grid;grid-template-columns:repeat(6,1fr);gap:28px;margin-top:60px}
-.tp{display:block}
-.tp .im{height:420px;overflow:hidden;background:var(--card)}
-.tp img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}
+.tp{display:flex;flex-direction:column}
+.tp .im{height:450px;display:flex;align-items:flex-end}
+.tp img{width:100%;height:auto;max-height:450px;object-fit:contain;display:block;transition:transform .6s var(--ease)}
 .tp:hover img{transform:scale(1.04)}
 .tp b{display:block;font-size:56px;font-weight:700;letter-spacing:-.03em;color:var(--orange);margin-top:20px;line-height:1;white-space:nowrap}
 .tp span{display:block;font-size:24px;line-height:1.3;margin-top:10px;color:var(--md)}
@@ -95,7 +95,7 @@ a{color:inherit;text-decoration:none}
 /* 7 formaty */
 .fmts{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
 .fmt{display:grid;grid-template-columns:180px 1fr;background:var(--card);height:300px;align-items:center}
-.fmt img{width:180px;height:300px;object-fit:cover;display:block}
+.fmt img{width:180px;height:300px;object-fit:contain;display:block;background:#0b0c2c}
 .fmt div{padding:0 28px}
 .fmt small{display:block;font-size:22px;font-weight:700;color:var(--orange);margin-bottom:10px;line-height:1.2}.fmt h3{font-size:34px;line-height:1.1}.fmt p{font-size:24px;line-height:1.35;color:var(--md);margin-top:10px}
 
@@ -124,24 +124,24 @@ a{color:inherit;text-decoration:none}
 #s11 .src{margin-top:26px}
 
 /* 12 statiky */
-.sts{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:56px}
+.sts{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;margin-top:48px}
 .st{display:block}
-.st img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--card)}
-.st small{display:block;font-size:21px;font-weight:700;color:var(--orange);line-height:1.2;margin-top:20px}
+.st img{width:100%;aspect-ratio:3/4;transition:transform .6s var(--ease);object-fit:cover;display:block;background:var(--card)}
+.st:hover img{transform:scale(1.03)}.st small{display:block;font-size:21px;font-weight:700;color:var(--orange);line-height:1.2;margin-top:18px}
 .st h3{font-size:30px;line-height:1.1;margin-top:8px}
 .st b{display:block;font-size:56px;letter-spacing:-.03em;color:var(--orange);line-height:1;margin-top:12px;white-space:nowrap}
 .st span{display:block;font-size:21px;line-height:1.35;color:var(--md);margin-top:8px}
 
 /* 13 preco */
-.why{display:grid;grid-template-columns:1fr 1fr;gap:34px 80px;margin-top:56px}
-.why>div{display:grid;grid-template-columns:90px 1fr;gap:10px;border-top:3px solid var(--navy);padding-top:24px}
-.why b{font-size:44px;color:var(--orange);font-weight:700;line-height:1}
-.why h3{font-size:36px;line-height:1.15}.why p{font-size:27px;line-height:1.4;margin-top:10px;color:var(--ml)}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:60px}
+.why>div{background:#fff;padding:38px 36px;height:300px}
+.why b{display:block;font-size:24px;color:var(--orange);font-weight:700}
+.why h3{font-size:36px;line-height:1.12;margin-top:16px}.why p{font-size:26px;line-height:1.4;margin-top:14px;color:var(--ml)}
 
 /* 14 sluzby */
 .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:60px}
 .sv{background:var(--card);padding:38px 36px;height:290px}
-.sv small{display:block;font-size:24px;font-weight:700;color:var(--orange)}
+.sv small{display:block;font-size:24px;font-weight:700;color:var(--orange)}.sv.o{background:var(--orange)}.sv.o small,.sv.o p{color:#fff}
 .sv h3{font-size:38px;line-height:1.12;margin-top:16px}.sv p{font-size:26px;line-height:1.4;color:var(--md);margin-top:14px}
 
 /* 15 cennik */
@@ -189,7 +189,7 @@ a{color:inherit;text-decoration:none}
       <div class="a" style="--d:.65s"><b>Kde nás nájdete</b><span>Instagram a TikTok @sidenoteczsk, web sidenote.media, vlastný podcast a štúdio v Prahe.</span></div>
     </div>
   </div>
-  <div class="ph" style="--d:.4s;--r:4deg;left:1250px;top:90px;width:300px;height:533px"><img src="img/designblok.jpg" alt="Juraj na Designbloku"></div>
+  <div class="ph" style="--d:.4s;--r:4deg;left:1250px;top:130px;width:300px;height:533px"><img src="img/designblok.jpg" alt="Juraj na Designbloku"></div>
   <div class="ph" style="--d:.55s;--r:-3deg;left:1520px;top:330px;width:290px;height:515px"><img src="img/superstar.jpg" alt="Rozhovor zo Superstar"></div>
   <div class="ph" style="--d:.7s;--r:-6deg;left:1180px;top:620px;width:300px;height:400px"><img src="img/wrong.jpg" alt=""></div>
 </section>
@@ -235,12 +235,12 @@ a{color:inherit;text-decoration:none}
 <section class="slide navy" id="s6">
   <div class="stack"><div class="box">Najsledovanejšie</div><div class="box" style="--d:.15s">za posledný polrok</div></div>
   <div class="tops">
-    <a class="tp a" style="--d:.25s" href="https://www.instagram.com/sidenoteczsk/" target="_blank" rel="noopener"><div class="im"><img src="img/adela.jpg" alt=""></div><b>1,5 mil.</b><span>Odkaz od Adély Jergovej</span></a>
-    <a class="tp a" style="--d:.32s" href="https://www.instagram.com/reel/DcYBfF_OssF/" target="_blank" rel="noopener"><div class="im"><img src="img/duo.jpg" alt=""></div><b>386 tis.</b><span>Adéla o tom, čo sa zmenilo za rok</span></a>
-    <a class="tp a" style="--d:.39s" href="https://www.instagram.com/p/DbSX8k9jaZh/" target="_blank" rel="noopener"><div class="im"><img src="img/baddest.jpg" alt=""></div><b>317 tis.</b><span>The Baddest Bitches Ain't in LA</span></a>
-    <a class="tp a" style="--d:.46s" href="https://www.instagram.com/reel/DfC-ZbUuBBN/" target="_blank" rel="noopener"><div class="im"><img src="img/medicine-sveter.jpg" alt=""></div><b>198 tis.</b><span>Prvý cozy sveter s Medicine</span></a>
-    <a class="tp a" style="--d:.53s" href="https://www.instagram.com/sidenoteczsk/" target="_blank" rel="noopener"><div class="im"><img src="img/duo2.jpg" alt=""></div><b>189 tis.</b><span>Unikli rebríčky top 5 songov</span></a>
-    <a class="tp a" style="--d:.6s" href="https://www.instagram.com/reel/Deb_enCiaJb/" target="_blank" rel="noopener"><div class="im"><img src="img/medicine-fall.jpg" alt=""></div><b>185 tis.</b><span>Jesenné trendy s Medicine</span></a>
+    <a class="tp a" style="--d:.25s" href="https://www.instagram.com/reel/DcbUS8KtYJY/" target="_blank" rel="noopener"><div class="im"><img src="img/adela-odkaz.jpg" alt=""></div><b>1,5 mil.</b><span>Odkaz od Adély Jergovej</span></a>
+    <a class="tp a" style="--d:.32s" href="https://www.instagram.com/p/DgfLA9rjdUI/" target="_blank" rel="noopener"><div class="im"><img src="img/top5.jpg" alt=""></div><b>189 tis.</b><span>Unikli rebríčky top 5 songov</span></a>
+    <a class="tp a" style="--d:.39s" href="https://www.instagram.com/p/DbSX8k9jaZh/" target="_blank" rel="noopener"><div class="im"><img src="img/baddest.jpg" alt=""></div><b>317 tis.</b><span>Ain't in LA, kampaň s Universal Music</span></a>
+    <a class="tp a" style="--d:.46s" href="https://www.instagram.com/p/DcQ-4Z2DUT5/" target="_blank" rel="noopener"><div class="im"><img src="img/mcd.jpg" alt=""></div><b>101 tis.</b><span>Kam zmizol český McDonald's?</span></a>
+    <a class="tp a" style="--d:.53s" href="https://www.instagram.com/reel/DfC-ZbUuBBN/" target="_blank" rel="noopener"><div class="im"><img src="img/medicine-sveter.jpg" alt=""></div><b>198 tis.</b><span>Prvý cozy sveter s Medicine</span></a>
+    <a class="tp a" style="--d:.6s" href="https://www.instagram.com/reel/DgCpM8muElT/" target="_blank" rel="noopener"><div class="im"><img src="img/jansociete.jpg" alt=""></div><b>79 tis.</b><span>Fav looks z JAN SOCIÉTÉ show</span></a>
   </div>
 </section>
 
@@ -252,7 +252,7 @@ a{color:inherit;text-decoration:none}
     <div class="fmt a" style="--d:.39s"><img src="img/medicine-fall.jpg" alt=""><div><small>Martin Kostyšák × Medicine</small><h3>Módne videá</h3><p>Trendy, outfity a styling. Prirodzene, nie ako reklama.</p></div></div>
     <div class="fmt a" style="--d:.46s"><img src="img/kaja-ln.jpg" alt=""><div><small>Karolína Floková × Live Nation</small><h3>Koncerty</h3><p>Čo stojí za to zažiť tento mesiac a kde kúpiť lístky.</p></div></div>
     <div class="fmt a" style="--d:.53s"><img src="img/zuzka.jpg" alt=""><div><small>Zuzana Kavečanská</small><h3>Móda a umenie</h3><p>Galérie, vlastná tvorba a styling. Hovorené videá pre Slovensko.</p></div></div>
-    <div class="fmt a" style="--d:.6s"><img src="img/adela-tour.jpg" alt=""><div><small>Naša redakcia</small><h3>Aktuality a statiky</h3><p>Popkultúra každý deň, carousely, súťaže a vlastné formáty.</p></div></div>
+    <div class="fmt a" style="--d:.6s"><img src="img/spotify.jpg" alt=""><div><small>Naša redakcia</small><h3>Aktuality a statiky</h3><p>Popkultúra každý deň, carousely, súťaže a vlastné formáty.</p></div></div>
   </div>
 </section>
 
@@ -264,9 +264,9 @@ a{color:inherit;text-decoration:none}
     <div class="kpis"><div class="a" style="--d:.4s"><b>317 tis.</b><span>zhliadnutí kampane</span></div><div class="a" style="--d:.5s"><b>1,9 mil.</b><span>zhliadnutí s Adélou spolu</span></div></div>
     <p class="note a" style="--d:.6s">K tomu exkluzívny rozhovor a odkaz od Adély, naše najsledovanejšie video za posledný polrok.</p>
   </div>
-  <div class="ph" style="--d:.3s;--r:-4deg;left:1060px;top:110px;width:390px;height:520px"><img src="img/baddest.jpg" alt=""></div>
-  <div class="phone" style="--d:.45s;--r:3deg;left:1460px;top:130px;width:360px;height:640px"><img src="img/adela.jpg" alt=""></div>
-  <div class="ph" style="--d:.6s;--r:5deg;left:1150px;top:640px;width:300px;height:400px"><img src="img/adela-tour.jpg" alt=""></div>
+  <div class="ph" style="--d:.3s;--r:-4deg;left:1060px;top:140px;width:390px;height:520px"><img src="img/baddest.jpg" alt=""></div>
+  <div class="phone" style="--d:.45s;--r:3deg;left:1460px;top:150px;width:360px;height:640px"><img src="img/adela-odkaz.jpg" alt=""></div>
+  <div class="ph" style="--d:.6s;--r:5deg;left:1150px;top:650px;width:300px;height:400px"><img src="img/duo.jpg" alt=""></div>
 </section>
 
 <section class="slide navy case" id="s9">
@@ -277,7 +277,7 @@ a{color:inherit;text-decoration:none}
     <div class="kpis"><div class="a" style="--d:.4s"><b>792 tis.</b><span>zhliadnutí za 6 reelsov</span></div><div class="a" style="--d:.5s"><b>132 tis.</b><span>v priemere na jedno video</span></div></div>
     <p class="note a" style="--d:.6s">Spolupracujeme od septembra 2026.</p>
   </div>
-  <div class="phone" style="--d:.3s;--r:-3deg;left:1060px;top:100px;width:360px;height:640px"><video src="img/martin.mp4" poster="img/martin.jpg" muted loop playsinline preload="metadata"></video></div>
+  <div class="phone" style="--d:.3s;--r:-3deg;left:1060px;top:140px;width:360px;height:640px"><video src="img/martin.mp4" poster="img/martin.jpg" muted loop playsinline preload="metadata"></video></div>
   <div class="ph" style="--d:.45s;--r:4deg;left:1470px;top:150px;width:330px;height:587px"><img src="img/medicine-sveter.jpg" alt=""></div>
 </section>
 
@@ -290,7 +290,7 @@ a{color:inherit;text-decoration:none}
       <span class="chip hi a" style="--d:.75s">2027: hlavný mediálny partner Zlin Design Week</span>
     </div>
   </div>
-  <div class="ph" style="--d:.4s;--r:5deg;left:1300px;top:90px;width:280px;height:373px"><img src="img/cabaret.jpg" alt=""></div>
+  <div class="ph" style="--d:.4s;--r:5deg;left:1300px;top:130px;width:280px;height:373px"><img src="img/cabaret.jpg" alt=""></div>
   <div class="ph" style="--d:.55s;--r:-4deg;left:1560px;top:250px;width:260px;height:462px"><img src="img/designblok.jpg" alt=""></div>
   <div class="ph" style="--d:.7s;--r:3deg;left:1310px;top:520px;width:270px;height:480px"><img src="img/superstar.jpg" alt=""></div>
 </section>
@@ -304,12 +304,12 @@ a{color:inherit;text-decoration:none}
     <div class="lg a" style="--d:.37s"><img class="tall" src="img/logo/oldspice.svg" alt="Old Spice"></div>
     <div class="lg a" style="--d:.41s"><img src="img/logo/cinemart.png" alt="CinemArt" class="tall"></div>
     <div class="lg a" style="--d:.45s"><img src="img/logo/dafilms.png" alt="DAFilms" class="tall"></div>
-    <div class="lg a" style="--d:.49s"><span>SYX</span></div>
+    <div class="lg a" style="--d:.49s"><img src="img/logo/syx.svg" alt="SYX" style="max-height:50px"></div>
     <div class="lg a" style="--d:.53s"><img src="img/logo/lorooro.svg" alt="Loro Oro" style="max-height:52px"></div>
     <div class="lg a" style="--d:.57s"><img src="img/logo/nooq.svg" alt="NOOQ" class="tall"></div>
     <div class="lg a" style="--d:.61s"><img src="img/logo/bmd.png" alt="Bratislavské módne dni" class="tall"></div>
     <div class="lg a" style="--d:.65s"><img src="img/logo/zdw.svg" alt="Zlin Design Week"></div>
-    <div class="lg a" style="--d:.69s"><span>Grape</span></div>
+    <div class="lg a" style="--d:.69s"><img src="img/logo/grape.svg" alt="Grape" class="tall"></div>
   </div>
   <p class="src a" style="--d:.8s">Kampane, obsah na mieru, súťaže, akreditácie a mediálne partnerstvá.</p>
 </section>
@@ -317,36 +317,35 @@ a{color:inherit;text-decoration:none}
 <section class="slide navy" id="s12">
   <div class="stack"><div class="box">Statické</div><div class="box" style="--d:.15s">spolupráce</div></div>
   <div class="sts">
-    <a class="st a" style="--d:.25s" href="https://www.instagram.com/p/DbSX8k9jaZh/" target="_blank" rel="noopener"><img src="img/baddest.jpg" alt=""><div><small>Universal Music</small><h3>Ain't in LA</h3><b>317 tis.</b><span>zhliadnutí v Bratislave a ďalších 40 tis. v Prahe</span></div></a>
-    <a class="st a" style="--d:.32s" href="https://www.instagram.com/p/Dg-brNLjcPW/" target="_blank" rel="noopener"><img src="img/ln-vianoce.jpg" alt=""><div><small>Live Nation</small><h3>Lístky pod stromček</h3><span>Vianočný výber koncertov ako darček pre rodičov</span></div></a>
-    <a class="st a" style="--d:.39s" href="https://www.instagram.com/p/Dew18d4jqk7/" target="_blank" rel="noopener"><img src="img/badw-sutaz.jpg" alt=""><div><small>Bratislava Design Week</small><h3>Súťaž o lístky</h3><span>Program festivalu a súťaž, ktorá rozprúdila komentáre</span></div></a>
-    <a class="st a" style="--d:.46s" href="https://www.instagram.com/p/Dgu9ga9jXs-/" target="_blank" rel="noopener"><img src="img/zdw.jpg" alt=""><div><small>Zlin Design Week</small><h3>Best in Design</h3><span>Open call pre mladých dizajnérov</span></div></a>
-    <a class="st a" style="--d:.53s" href="https://www.instagram.com/p/DdBHwglDvKs/" target="_blank" rel="noopener"><img src="img/bmd.jpg" alt=""><div><small>Bratislavské módne dni</small><h3>Runway season</h3><span>Všetko, čo treba vedieť pred prehliadkami</span></div></a>
-    <a class="st a" style="--d:.6s" href="https://www.instagram.com/p/Ddqg9tYjnpS/" target="_blank" rel="noopener"><img src="img/dafilms.jpg" alt=""><div><small>DAFilms</small><h3>Filmový tip</h3><span>Volklore, film so strieborným študentským Oscarom</span></div></a>
+    <a class="st a" style="--d:.25s" href="https://www.instagram.com/p/DbSX8k9jaZh/" target="_blank" rel="noopener"><img src="img/baddest.jpg" alt=""><small>Universal Music</small><h3>Ain't in LA</h3><b>317 tis.</b><span>zhliadnutí v Bratislave a ďalších 40 tis. v Prahe</span></a>
+    <a class="st a" style="--d:.32s" href="https://www.instagram.com/p/Dg-brNLjcPW/" target="_blank" rel="noopener"><img src="img/ln.jpg" alt=""><small>Live Nation</small><h3>Lístky pod stromček</h3><span>Vianočný výber koncertov ako darček pre rodičov</span></a>
+    <a class="st a" style="--d:.39s" href="https://www.instagram.com/p/Dew18d4jqk7/" target="_blank" rel="noopener"><img src="img/badw.jpg" alt=""><small>Bratislava Design Week</small><h3>Súťaž o lístky</h3><span>Program festivalu a súťaž, ktorá rozprúdila komentáre</span></a>
+    <a class="st a" style="--d:.46s" href="https://www.instagram.com/p/Dgu9ga9jXs-/" target="_blank" rel="noopener"><img src="img/zdw.jpg" alt=""><small>Zlin Design Week</small><h3>Best in Design</h3><span>Open call pre mladých dizajnérov</span></a>
+    <a class="st a" style="--d:.53s" href="https://www.instagram.com/p/Ddqg9tYjnpS/" target="_blank" rel="noopener"><img src="img/dafilms.jpg" alt=""><small>DAFilms</small><h3>Filmový tip</h3><span>Volklore, film so strieborným študentským Oscarom</span></a>
   </div>
 </section>
 
 <section class="slide cream" id="s13">
   <div class="stack"><div class="box">Prečo práve</div><div class="box" style="--d:.15s">SideNote</div></div>
   <div class="why">
-    <div class="a" style="--d:.25s"><b>01</b><div><h3>Dosah ďaleko za sledovateľov</h3><p>Väčšinu zhliadnutí nám prinášajú noví ľudia. Vaša značka nezostane v bubline.</p></div></div>
-    <div class="a" style="--d:.32s"><b>02</b><div><h3>Hovoríme jazykom publika</h3><p>Sme rovnaká generácia ako tí, ktorých chcete osloviť. Vieme, čo funguje a čo je cringe.</p></div></div>
-    <div class="a" style="--d:.39s"><b>03</b><div><h3>Česko a Slovensko naraz</h3><p>Jedna spolupráca, dva trhy. Bez prekladania a bez dvoch agentúr.</p></div></div>
-    <div class="a" style="--d:.46s"><b>04</b><div><h3>Všetko pod jednou strechou</h3><p>Nápad, natáčanie, strih, grafika, texty aj zverejnenie. Rýchlo a bez zbytočných kôl.</p></div></div>
-    <div class="a" style="--d:.53s"><b>05</b><div><h3>Sme tam, kde sa to deje</h3><p>Festivaly, módne týždne, premiéry a koncerty. Vašu značku vieme dostať priamo na miesto.</p></div></div>
-    <div class="a" style="--d:.6s"><b>06</b><div><h3>Rastieme každý mesiac</h3><p>Za necelý rok od nuly k miliónom zhliadnutí. S nami rastiete aj vy.</p></div></div>
+    <div class="a" style="--d:.25s"><b>01</b><h3>Dosah ďaleko za sledovateľov</h3><p>Väčšinu zhliadnutí nám prinášajú noví ľudia. Vaša značka nezostane v bubline.</p></div>
+    <div class="a" style="--d:.32s"><b>02</b><h3>Hovoríme jazykom publika</h3><p>Sme rovnaká generácia ako tí, ktorých chcete osloviť. Vieme, čo funguje a čo je cringe.</p></div>
+    <div class="a" style="--d:.39s"><b>03</b><h3>Česko a Slovensko naraz</h3><p>Jedna spolupráca, dva trhy. Bez prekladania a bez dvoch agentúr.</p></div>
+    <div class="a" style="--d:.46s"><b>04</b><h3>Všetko pod jednou strechou</h3><p>Nápad, natáčanie, strih, grafika, texty aj zverejnenie. Rýchlo a bez zbytočných kôl.</p></div>
+    <div class="a" style="--d:.53s"><b>05</b><h3>Sme tam, kde sa to deje</h3><p>Festivaly, módne týždne, premiéry a koncerty. Vaša značka môže byť súčasťou toho, čo ľudia chcú vidieť.</p></div>
+    <div class="a" style="--d:.6s"><b>06</b><h3>Rastieme každý mesiac</h3><p>Za necelý rok od nuly k miliónom zhliadnutí. S nami rastiete aj vy.</p></div>
   </div>
 </section>
 
 <section class="slide navy" id="s14">
   <div class="stack"><div class="box">Čo pre vás</div><div class="box" style="--d:.15s">vieme urobiť</div></div>
   <div class="svc">
-    <div class="sv a" style="--d:.25s"><small>01</small><h3>Reels a TikToky</h3><p>Videá s našimi tvorcami na Instagrame aj TikToku, s boostingom.</p></div>
+    <div class="sv a" style="--d:.25s"><small>01</small><h3>Reels a TikToky</h3><p>Videá s našimi tvorcami na Instagrame aj TikToku. S boostingom aj bez neho.</p></div>
     <div class="sv a" style="--d:.32s"><small>02</small><h3>PR články a rozhovory</h3><p>Texty na sidenote.media s teasingom na sociálnych sieťach.</p></div>
     <div class="sv a" style="--d:.39s"><small>03</small><h3>Eventy a mediálne partnerstvá</h3><p>Pokrytie vášho eventu od pozvánky až po recap video.</p></div>
     <div class="sv a" style="--d:.46s"><small>04</small><h3>Influencer booking</h3><p>Vyberieme tvorcov, navrhneme koncept a celú kampaň odriadime.</p></div>
-    <div class="sv a" style="--d:.53s"><small>05</small><h3>Produkcia</h3><p>Video a foto pre vaše vlastné kanály a reklamu.</p></div>
-    <div class="sv a" style="--d:.6s"><small>06</small><h3>Súťaže a pop‑upy</h3><p>Aktivácie, ktoré ľudí dostanú k vašej značke naživo.</p></div>
+    <div class="sv a" style="--d:.53s"><small>05</small><h3>Súťaže a pop‑upy</h3><p>Aktivácie, ktoré ľudí dostanú k vašej značke naživo.</p></div>
+    <div class="sv o a" style="--d:.6s"><small>06</small><h3>A oveľa viac</h3><p>Máte nápad, ktorý sa nezmestí do žiadnej škatuľky? Presne také máme najradšej.</p></div>
   </div>
 </section>
 
