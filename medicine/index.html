@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SideNote: ponuka len pre vás</title>
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Súkromná ponuka. Otvorí sa len cez váš odkaz.">
+<meta property="og:title" content="Táto ponuka je len pre vás"><meta property="og:description" content="Súkromná ponuka od SideNote. Otvorí sa len cez váš odkaz.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://collab.sidenote.media/medicine/"><meta property="og:image" content="https://collab.sidenote.media/medicine/nahlad.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Satoshi;src:url(b.woff2);font-weight:700}@font-face{font-family:Satoshi;src:url(m.woff2);font-weight:500}
+*{box-sizing:border-box;margin:0}body{min-height:100vh;min-height:100dvh;background:#101240;color:#FFF3EC;font:500 18px/1.45 Satoshi,Arial,sans-serif;display:flex;flex-direction:column;padding:clamp(24px,5vw,64px)}
+img{height:34px;width:auto;align-self:flex-start}main{margin:auto 0}
+h1{font-size:clamp(36px,8.4vw,112px);line-height:1;text-transform:uppercase;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+h1 span{display:table;background:#F85B0D;padding:.16em .24em .09em;animation:o .7s cubic-bezier(.7,0,.2,1) both}h1 span+span{margin-top:-1px;animation-delay:.15s}@keyframes o{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(-2px)}}
+p{margin:26px 0;max-width:520px}form{display:flex;flex-wrap:wrap;gap:10px}[hidden]{display:none!important}
+input{font:500 18px Satoshi,Arial;padding:14px 16px;border:0;width:260px;background:#FFF3EC;color:#101240}
+button{font:700 18px Satoshi,Arial;padding:15px 24px;border:0;background:#F85B0D;color:#fff;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}#b{height:6px;background:#2C2E6A;max-width:420px;margin-bottom:22px}#b i{display:block;height:100%;width:0;background:#F85B0D}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<img src="sidenote.png" alt="SideNote">
+<main><h1><span>Táto ponuka</span><span>je len pre vás</span></h1>
+<p id="t">Pripravujeme ju, chvíľku vydržte.</p>
+<div id="b" hidden><i></i></div>
+<button id="go" hidden>Otvoriť ponuku</button>
+<form id="f" hidden><input id="k" aria-label="Kód" placeholder="Váš kód" autocomplete="off"><button>Odomknúť</button></form></main>
+<script>
+(function(){
+var N=[3400000, 3400000, 3400000, 3400000, 3216133],$=function(i){return document.getElementById(i)},t=$('t'),data=null;
+var h=/[#&]k=([\w-]+)/.exec(location.hash),key=h&&h[1];
+try{key=key||sessionStorage.getItem('sn-k');}catch(e){}
+function ask(m){t.textContent=m;$('b').hidden=true;$('go').hidden=true;$('f').hidden=false;$('k').focus();}
+async function load(){if(data)return data;$('b').hidden=false;var parts=[],got=0,all=N.reduce(function(a,b){return a+b;});
+  for(var i=0;i<N.length;i++){var r=await fetch('p'+i+'.bin');if(!r.ok)throw 0;var rd=r.body.getReader();for(;;){var x=await rd.read();if(x.done)break;parts.push(x.value);got+=x.value.length;$('b').firstChild.style.width=got/all*100+'%';}}
+  var u=new Uint8Array(got),o=0;parts.forEach(function(p){u.set(p,o);o+=p.length;});return data=u;}
+async function open(k){k=k.trim().toLowerCase();var u,d;$('f').hidden=true;t.textContent='Otvárame vašu ponuku.';
+  try{u=await load();}catch(e){t.textContent='Nepodarilo sa ju načítať. Skúste stránku obnoviť.';return;}
+  try{var m=await crypto.subtle.importKey('raw',new TextEncoder().encode(k),'PBKDF2',false,['deriveKey']);
+    var a=await crypto.subtle.deriveKey({name:'PBKDF2',salt:u.slice(0,16),iterations:600000,hash:'SHA-256'},m,{name:'AES-GCM',length:256},false,['decrypt']);
+    d=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:u.slice(16,28)},a,u.slice(28)));}
+  catch(e){ask('Tento kód nesedí. Skúste ho zadať ešte raz.');return;}
+  try{sessionStorage.setItem('sn-k',k);}catch(e){}
+  var L=new DataView(d.buffer).getUint32(0),H=JSON.parse(new TextDecoder().decode(d.slice(4,4+L))),o=4+L,html='',urls=[];
+  H.forEach(function(f){var c=d.slice(o,o+f[2]);o+=f[2];if(f[0]==='index.html')html=new TextDecoder().decode(c);else urls.push([f[0],URL.createObjectURL(new Blob([c],{type:f[1]}))]);});
+  urls.forEach(function(x){html=html.split(x[0]).join(x[1]);});
+  $('b').hidden=true;t.textContent='Pripravené. Dostane sa k nej len ten, kto má váš odkaz.';$('go').hidden=false;$('go').focus();
+  $('go').onclick=function(){history.replaceState(null,'',location.pathname);document.open();document.write(html);document.close();};
+}
+$('f').onsubmit=function(e){e.preventDefault();open($('k').value);};
+if(key)open(key);else ask('Otvorí sa cez odkaz z mailu alebo po zadaní kódu.');
+})();
+</script></body></html>
