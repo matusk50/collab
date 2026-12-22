@@ -133,6 +133,26 @@ a{color:inherit;text-decoration:none}
 .st span{display:block;font-size:21px;line-height:1.35;color:var(--md);margin-top:8px}
 
 /* 13 preco */
+.when{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+.when>div{border-top:3px solid var(--orange);padding-top:22px}
+.when b{font-size:24px;color:var(--orange);font-weight:700}
+.when h3{font-size:38px;line-height:1.12;margin-top:10px;color:var(--cream)}
+.when p{font-size:26px;line-height:1.4;margin-top:12px;color:rgba(255,243,236,.75)}
+.cmp{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:26px;margin-top:60px;align-items:stretch}
+.cmp>div{background:#fff;padding:40px 38px}
+.cmp b{display:block;font-size:34px;line-height:1.15;font-weight:700}
+.cmp p{font-size:27px;line-height:1.42;margin-top:18px;color:var(--ml)}
+.cmp .sn{background:var(--orange)}.cmp .sn b,.cmp .sn p{color:#fff}
+.tbl{display:grid;grid-template-columns:240px 1.3fr 1fr 1fr;margin-top:30px;font-size:24px;line-height:1.32}
+.tbl>div{padding:13px 22px;border-top:2px solid var(--ll);color:var(--ml)}
+.tbl .th{border-top:0;font-weight:700;font-size:24px;color:var(--navy);padding-bottom:16px}
+.tbl .tl{font-weight:700;color:var(--navy);padding-left:0}
+.tbl .sn{background:var(--orange);color:#fff;border-top-color:rgba(255,255,255,.25)}
+.tbl .th.sn{color:#fff;padding-top:4px}
+.tbl .gr{border-top:0;font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ml);padding-top:0;padding-bottom:6px}
+.tbl .gr.sn{color:#fff;padding-top:16px}
+.tbl .gr.k{grid-column:span 2;align-self:end;border-bottom:2px solid var(--ml);margin:0 0 8px 22px;padding-left:0}
+.tbl .sn b{font-weight:700}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:60px}
 .why>div{background:#fff;padding:38px 36px;height:300px}
 .why b{display:block;font-size:24px;color:var(--orange);font-weight:700}
@@ -184,7 +204,7 @@ a{color:inherit;text-decoration:none}
 <section class="slide cream" id="s2">
   <div class="txt">
     <div class="stack"><div class="box">Kto sme</div></div>
-    <p class="lead a" style="--d:.25s">Robíme obsah, ktorý by sme sami chceli vidieť. Rýchlo, s vlastným hlasom a vždy s vkusom. Nerobíme politiku ani bulvár.</p>
+    <p class="lead a" style="--d:.25s">SideNote je médium od našej generácie pre našu generáciu. Sledujeme módu, hudbu, popkultúru a lifestyle v Česku aj na Slovensku a neprinášame len správu, ale aj kontext: prečo je to dôležité a čo to znamená pre nás. Rýchlo, s vlastným hlasom a vždy s vkusom. Nerobíme politiku ani bulvár.</p>
     <div class="facts">
       <div class="a" style="--d:.35s"><b>Začiatok</b><span>Nápad vznikol v decembri 2025, prvý post išiel von v januári 2026.</span></div>
       <div class="a" style="--d:.45s"><b>Témy</b><span>Móda, hudba, popkultúra, lifestyle a kultúra.</span></div>
@@ -195,6 +215,32 @@ a{color:inherit;text-decoration:none}
   <div class="ph" style="--d:.4s;--r:4deg;left:1250px;top:130px;width:300px;height:533px"><img src="img/designblok.jpg" alt="Juraj na Designbloku"></div>
   <div class="ph" style="--d:.55s;--r:-3deg;left:1520px;top:330px;width:290px;height:515px"><img src="img/superstar.jpg" alt="Rozhovor zo Superstar"></div>
   <div class="ph" style="--d:.7s;--r:-6deg;left:1180px;top:620px;width:300px;height:400px"><img src="img/wrong.jpg" alt=""></div>
+</section>
+
+<section class="slide navy" id="s2b">
+  <div class="stack"><div class="box">Kedy osloviť</div><div class="box" style="--d:.15s">SideNote</div></div>
+  <div class="when">
+    <div class="a" style="--d:.3s"><b>01</b><h3>Uvádzate novinku</h3><p>Kolekciu, produkt, album alebo turné a chcete, aby sa o tom hovorilo.</p></div>
+    <div class="a" style="--d:.4s"><b>02</b><h3>Robíte event</h3><p>Festival, koncert, show či pop-up, ktorý potrebuje ľudí pred aj po.</p></div>
+    <div class="a" style="--d:.5s"><b>03</b><h3>Chcete Česko aj Slovensko</h3><p>Jeden partner, jedna kampaň, publikum v oboch krajinách naraz.</p></div>
+    <div class="a" style="--d:.6s"><b>04</b><h3>Nechcete, aby to vyzeralo ako reklama</h3><p>Obsah, ktorý ľudia pozrú a pošlú ďalej, lebo ich baví.</p></div>
+    <div class="a" style="--d:.7s"><b>05</b><h3>Hľadáte tváre a tvorcov</h3><p>Naši moderátori a tvorcovia vašu značku predstavia po svojom.</p></div>
+    <div class="a" style="--d:.8s"><b>06</b><h3>Chcete mladé publikum, nie všetkých</h3><p>Presne tých, ktorí trendy tvoria, nie len sledujú.</p></div>
+  </div>
+</section>
+
+<section class="slide cream" id="s2c">
+  <div class="stack"><div class="box">Prečo my</div><div class="box" style="--d:.15s">a nie niekto iný</div></div>
+  <div class="tbl">
+    <div class="gr"></div><div class="gr sn">My</div><div class="gr k">Konkurencia</div>
+    <div class="th"></div><div class="th sn">SideNote</div><div class="th">Veľké lifestyle médiá</div><div class="th">Módne a kultúrne magazíny</div>
+    <div class="tl a" style="--d:0.30s">Publikum</div><div class="sn a" style="--d:0.30s">Mladí, ktorí trendy tvoria, nie len sledujú.</div><div class="a" style="--d:0.30s">Všetci, od tínedžerov po rodičov.</div><div class="a" style="--d:0.30s">Úzka komunita fanúšikov módy a kultúry.</div>
+    <div class="tl a" style="--d:0.38s">Dosah</div><div class="sn a" style="--d:0.38s"><b>72 %</b> zhliadnutí od ľudí, ktorí nás ešte nesledujú.</div><div class="a" style="--d:0.38s">Veľký, ale rozptýlený.</div><div class="a" style="--d:0.38s">Hlavne vlastní sledovatelia.</div>
+    <div class="tl a" style="--d:0.46s">Česko aj Slovensko</div><div class="sn a" style="--d:0.46s"><b>51 %</b> Česko, <b>43 %</b> Slovensko. Jedna kampaň pre obe krajiny.</div><div class="a" style="--d:0.46s">Zvyčajne silné v jednej krajine.</div><div class="a" style="--d:0.46s">Väčšinou jedna krajina.</div>
+    <div class="tl a" style="--d:0.54s">Rýchlosť</div><div class="sn a" style="--d:0.54s">Reagujeme hneď. Adélin odkaz: <b>1,5 mil.</b> zhliadnutí.</div><div class="a" style="--d:0.54s">Rýchle, ale rovnaké pre všetkých.</div><div class="a" style="--d:0.54s">Pomalší, skôr mesačný rytmus.</div>
+    <div class="tl a" style="--d:0.62s">Tváre</div><div class="sn a" style="--d:0.62s">Vlastní moderátori a tvorcovia: Juraj, Karolína, Martin a ďalší.</div><div class="a" style="--d:0.62s">Redakcia zostáva v pozadí.</div><div class="a" style="--d:0.62s">Autori a fotografi.</div>
+    <div class="tl a" style="--d:0.70s">Obsah</div><div class="sn a" style="--d:0.70s">Na mieru, vo formáte, ktorý ľudia sami pošlú ďalej.</div><div class="a" style="--d:0.70s">PR článok alebo banner.</div><div class="a" style="--d:0.70s">Editoriály a estetika.</div>
+  </div>
 </section>
 
 <section class="slide orange" id="s3">
